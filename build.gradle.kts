@@ -1,0 +1,5 @@
+// Pinned toolchain (see build-config.json and README.md). Do not use dynamic versions.
+plugins {
+    id("com.android.application") version "8.7.3" apply false
+    id("org.jetbrains.kotlin.android") version "2.1.20" apply false
+}

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Light theme palette. Single source of truth for app AND lesson-page colours:
+  every colour below is also passed to the lesson page as a CSS variable (name_with_underscores becomes the CSS variable "name-with-dashes").
+  Change a value here and rebuild. Dark theme values: res/values-night/colors.xml.
+-->
+<resources>
+    <!-- Page and screen background -->
+    <color name="bg">#FFFFFF</color>
+    <!-- Main text -->
+    <color name="text">#1B1B1B</color>
+    <!-- Secondary text, glosses -->
+    <color name="text2">#5A6270</color>
+    <!-- Bold text in lessons, letters -->
+    <color name="strong">#173F80</color>
+    <!-- Italic text, example words -->
+    <color name="em">#A0461A</color>
+    <!-- Top bars and the lesson week band -->
+    <color name="band">#2F68BE</color>
+    <!-- Text and icons on the band colour -->
+    <color name="on_band">#FFFFFF</color>
+    <!-- Lesson number box -->
+    <color name="navy">#1F4E9C</color>
+    <!-- Clock hour hand -->
+    <color name="navy_line">#1F4E9C</color>
+    <!-- Review days, 'write on paper' tab -->
+    <color name="gold">#9A6508</color>
+    <!-- Gold text on the page background -->
+    <color name="gold_text">#8A5A06</color>
+    <!-- Headings, accent colour, focused fields -->
+    <color name="heading">#2B5DAA</color>
+    <!-- Key box under the lesson title -->
+    <color name="yellow">#FFF3A0</color>
+    <!-- Text in the key box -->
+    <color name="yellow_text">#1B1B1B</color>
+    <!-- Bold text in the key box -->
+    <color name="key_strong">#7A1C3A</color>
+    <!-- Background of exercise and key-point sections -->
+    <color name="side">#EAF2F5</color>
+    <!-- Section tabs, diagram lines -->
+    <color name="tab">#2B5DAA</color>
+    <!-- 'And more' tab -->
+    <color name="teal">#2D7180</color>
+    <!-- List bullets and exercise numbers -->
+    <color name="bullet">#2F6FC4</color>
+    <!-- Light boxes (notes, tips, cards) -->
+    <color name="sky">#DCE9F3</color>
+    <!-- Diagram fills -->
+    <color name="sky_strong">#BFD6EE</color>
+    <!-- Cards and tables -->
+    <color name="card">#FFFFFF</color>
+    <!-- Tip label -->
+    <color name="red">#B3261E</color>
+    <!-- Table lines, dividers -->
+    <color name="divider">#C9D6E3</color>
+    <!-- Table header background -->
+    <color name="table_head">#EDF4FB</color>
+    <!-- Typed answers -->
+    <color name="input_text">#10233F</color>
+    <!-- Answer field background -->
+    <color name="input_bg">#E8F0FA</color>
+    <!-- Answer field while typing -->
+    <color name="input_focus_bg">#FFFFFF</color>
+    <!-- Answer field underline -->
+    <color name="input_line">#3D5A86</color>
+    <!-- Highlighted diagram box -->
+    <color name="hot_bg">#FFF3A0</color>
+    <!-- Highlighted diagram border, clock minute hand -->
+    <color name="hot_line">#C98A1A</color>
+    <!-- Text in a highlighted diagram box -->
+    <color name="hot_text">#5A3B00</color>
+    <!-- Correct answers, solutions -->
+    <color name="ok">#1B6E31</color>
+    <!-- Background of a correct field and of solutions -->
+    <color name="ok_bg">#E2F3E6</color>
+    <!-- Wrong answers -->
+    <color name="bad">#B3261E</color>
+    <!-- Background of a wrong field -->
+    <color name="bad_bg">#FCE8E6</color>
+    <!-- Launcher icon background (same in both themes) -->
+    <color name="launcher_background">#2F68BE</color>
+</resources>

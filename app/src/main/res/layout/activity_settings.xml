@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:id="@+id/top_bar"
+        style="@style/TopBar">
+
+        <ImageButton
+            android:id="@+id/back_button"
+            style="@style/TopBarIcon"
+            android:src="@drawable/ic_arrow_left" />
+
+        <TextView
+            android:id="@+id/top_title"
+            style="@style/TopBarTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/space_xs"
+            android:layout_weight="1"
+            android:accessibilityHeading="true" />
+    </LinearLayout>
+
+    <ScrollView
+        android:id="@+id/scroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false">
+
+        <LinearLayout
+            android:id="@+id/content"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="@dimen/space_xl">
+
+            <!-- Appearance -->
+            <TextView
+                android:id="@+id/section_appearance"
+                style="@style/SectionHeader" />
+
+            <LinearLayout
+                android:id="@+id/row_language"
+                style="@style/SettingsRow">
+
+                <TextView
+                    android:id="@+id/language_title"
+                    style="@style/RowTitle" />
+
+                <TextView
+                    android:id="@+id/language_value"
+                    style="@style/RowSummary" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/row_theme"
+                style="@style/SettingsRow">
+
+                <TextView
+                    android:id="@+id/theme_title"
+                    style="@style/RowTitle" />
+
+                <TextView
+                    android:id="@+id/theme_value"
+                    style="@style/RowSummary" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingStart="@dimen/space_l"
+                android:paddingTop="@dimen/space_m"
+                android:paddingEnd="@dimen/space_l"
+                android:paddingBottom="@dimen/space_m">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/text_size_title"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:labelFor="@+id/text_size_seek"
+                        android:textColor="@color/text"
+                        android:textSize="@dimen/text_body" />
+
+                    <TextView
+                        android:id="@+id/text_size_value"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:importantForAccessibility="no"
+                        android:textColor="@color/heading"
+                        android:textSize="@dimen/text_body"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <SeekBar
+                    android:id="@+id/text_size_seek"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/touch_target" />
+
+                <TextView
+                    android:id="@+id/text_size_preview"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:importantForAccessibility="no"
+                    android:textColor="@color/text"
+                    android:textSize="@dimen/text_body" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/row_stress"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingStart="@dimen/space_l"
+                android:paddingTop="@dimen/space_s"
+                android:paddingEnd="@dimen/space_l"
+                android:paddingBottom="@dimen/space_m">
+
+                <Switch
+                    android:id="@+id/stress_switch"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minHeight="@dimen/touch_target"
+                    android:textColor="@color/text"
+                    android:textSize="@dimen/text_body" />
+
+                <TextView
+                    android:id="@+id/stress_summary"
+                    style="@style/RowSummary" />
+            </LinearLayout>
+
+            <!-- Typing help -->
+            <TextView
+                android:id="@+id/section_typing"
+                style="@style/SectionHeader" />
+
+            <TextView
+                android:id="@+id/typing_text"
+                style="@style/BodyText" />
+
+            <!-- Data -->
+            <TextView
+                android:id="@+id/section_data"
+                style="@style/SectionHeader" />
+
+            <LinearLayout
+                android:id="@+id/row_export"
+                style="@style/SettingsRow">
+
+                <TextView
+                    android:id="@+id/export_title"
+                    style="@style/RowTitle" />
+
+                <TextView
+                    android:id="@+id/export_summary"
+                    style="@style/RowSummary" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/row_import"
+                style="@style/SettingsRow">
+
+                <TextView
+                    android:id="@+id/import_title"
+                    style="@style/RowTitle" />
+
+                <TextView
+                    android:id="@+id/import_summary"
+                    style="@style/RowSummary" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/row_reset_progress"
+                style="@style/SettingsRow">
+
+                <TextView
+                    android:id="@+id/reset_progress_title"
+                    style="@style/RowTitle"
+                    android:textColor="@color/red" />
+
+                <TextView
+                    android:id="@+id/reset_progress_summary"
+                    style="@style/RowSummary" />
+            </LinearLayout>
+
+            <!-- About -->
+            <TextView
+                android:id="@+id/section_about"
+                style="@style/SectionHeader" />
+
+            <TextView
+                android:id="@+id/version_text"
+                style="@style/BodyText"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/privacy_text"
+                style="@style/BodyText" />
+
+            <TextView
+                android:id="@+id/backup_text"
+                style="@style/BodyText" />
+
+            <TextView
+                android:id="@+id/licenses_text"
+                style="@style/BodyText"
+                android:textColor="@color/text2" />
+
+            <Button
+                android:id="@+id/reset_settings_button"
+                style="@style/NavButton"
+                android:layout_marginStart="@dimen/space_s"
+                android:layout_marginTop="@dimen/space_m" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

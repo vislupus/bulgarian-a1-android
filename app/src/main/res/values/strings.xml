@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  English UI texts (default language). Bulgarian translations: res/values-bg/strings.xml.
+  Lesson content is not here: it comes from the lesson files in assets/lessons and is the same in both languages.
+-->
+<resources>
+    <string name="app_name">Bulgarian A1</string>
+
+    <!-- Common actions -->
+    <string name="action_settings">Settings</string>
+    <string name="action_back">Back</string>
+    <string name="action_more">More options</string>
+    <string name="action_retry">Try again</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_import">Import</string>
+    <string name="loading">Loading…</string>
+
+    <!-- Course list -->
+    <string name="course_error">The course could not be loaded.</string>
+    <string name="continue_start_label">Start here</string>
+    <string name="continue_label">Continue</string>
+    <string name="continue_day">Day %1$d · %2$s</string>
+    <string name="continue_hint">Each day matches the same page number in the printed book.</string>
+    <string name="progress_days">%1$d of %2$d days completed</string>
+    <string name="week_label">Week %1$d</string>
+    <string name="lesson_meta">%1$s · page %2$d</string>
+    <string name="lesson_meta_fields">%1$s · page %2$d · %3$d/%4$d filled</string>
+    <string name="lesson_review">Review</string>
+    <string name="lesson_completed">Completed</string>
+    <string name="lesson_row_description">Day %1$d: %2$s. %3$s</string>
+
+    <!-- Lesson screen -->
+    <string name="lesson_bar_title">Day %1$d · %2$s</string>
+    <string name="lesson_bar_subtitle">Week %1$d · book page %2$d</string>
+    <string name="lesson_previous">Previous</string>
+    <string name="lesson_next">Next</string>
+    <string name="lesson_position">%1$d / %2$d</string>
+    <string name="lesson_error">This lesson could not be opened.</string>
+    <string name="lesson_view_stopped">The lesson view stopped. Open it again.</string>
+    <string name="save_failed">Your answer could not be saved.</string>
+    <string name="menu_text_larger">Larger text</string>
+    <string name="menu_text_smaller">Smaller text</string>
+    <string name="menu_clear">Clear answers…</string>
+    <string name="text_size_now">Text size: %1$d%%</string>
+    <string name="clear_title">Clear day %1$d?</string>
+    <string name="clear_message">This deletes your answers and ticks in this lesson. It cannot be undone.</string>
+    <string name="cleared">Answers cleared</string>
+    <!-- Accessibility labels of the fields inside a lesson -->
+    <string name="field_answer_label">Answer %1$d</string>
+    <string name="field_tick_label">Tick %1$d</string>
+    <!-- Answer check in lessons -->
+    <string name="check_answers">Check answers</string>
+    <string name="show_answers">Show answers</string>
+    <string name="hide_answers">Hide answers</string>
+    <string name="answer_solution_label">Answer:</string>
+    <string name="answer_example_label">Example:</string>
+    <string name="check_result_correct">%1$d of %2$d correct</string>
+    <string name="check_result_all_correct">All correct (%1$d of %1$d). Well done!</string>
+    <string name="check_result_empty">%1$d not answered yet</string>
+    <string name="check_result_free">Free answers (translations, your own sentences) are not checked: compare them with the examples under “Show answers”.</string>
+    <string name="check_latin_hint">Some answers contain Latin letters. Switch the keyboard to Bulgarian (Cyrillic).</string>
+    <string name="check_mark_correct">correct</string>
+    <string name="check_mark_wrong">wrong</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_language">App language</string>
+    <string name="settings_language_hint">The lessons are the same in both languages.</string>
+    <string name="settings_theme">Theme</string>
+    <string name="theme_system">System default</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="settings_text_size">Lesson text size</string>
+    <string name="settings_text_size_value">%1$d%%</string>
+    <string name="settings_stress">Stress marks</string>
+    <string name="settings_stress_summary">Show accents such as вода́ that mark the stressed syllable.</string>
+    <string name="settings_typing">Typing in Cyrillic</string>
+    <string name="settings_typing_text">To type your answers in Bulgarian, add a Bulgarian keyboard in your phone\'s keyboard settings (for Gboard: Gboard settings › Languages › Add keyboard › Bulgarian). The phonetic layout puts letters on keys that sound similar (а on A, б on B …). Switch keyboards with the globe key.</string>
+    <string name="settings_data">Your progress</string>
+    <string name="settings_export">Export progress</string>
+    <string name="settings_export_summary">Save all answers and ticks to a file.</string>
+    <string name="settings_import">Import progress</string>
+    <string name="settings_import_summary">Replace the current progress with an exported file.</string>
+    <string name="settings_reset_progress">Delete all progress</string>
+    <string name="settings_reset_progress_summary">Remove every answer and tick in all lessons.</string>
+    <string name="settings_about">About</string>
+    <string name="settings_version">Version %1$s</string>
+    <string name="settings_privacy">Works offline. No account, no ads, no tracking. Your answers are stored only on this phone.</string>
+    <string name="settings_backup_note">Uninstalling the app or clearing its storage deletes your answers. Use Export progress to keep a copy.</string>
+    <string name="settings_licenses">Icons: Lucide (ISC License). Letter shapes in day 6: Lora typeface (SIL Open Font License 1.1).</string>
+    <string name="settings_reset_settings">Reset settings to defaults</string>
+    <string name="settings_reset_done">Settings reset</string>
+
+    <!-- Export / import -->
+    <string name="export_done">Progress saved</string>
+    <string name="export_failed">The file could not be saved.</string>
+    <string name="import_title">Replace your progress?</string>
+    <string name="import_message">The file contains %1$s in %2$s. Importing replaces all current progress (%3$s).</string>
+    <string name="import_done">Progress imported</string>
+    <string name="import_unreadable">The file could not be read.</string>
+    <string name="import_too_large">The file is too large to be a progress file.</string>
+    <string name="import_not_progress">This is not a progress file from this app.</string>
+    <string name="import_newer">This file was made by a newer version of the app. Update the app first.</string>
+    <string name="import_invalid">The file is damaged or contains unexpected data. Nothing was changed.</string>
+    <string name="import_failed">Import failed. Your previous progress is unchanged.</string>
+    <string name="reset_title">Delete all progress?</string>
+    <string name="reset_message">All answers and ticks in all %1$d lessons will be deleted. Export your progress first if you want a copy.</string>
+    <string name="reset_done">All progress deleted</string>
+
+    <plurals name="answers_count">
+        <item quantity="one">%d answer</item>
+        <item quantity="other">%d answers</item>
+    </plurals>
+    <plurals name="lessons_count">
+        <item quantity="one">%d lesson</item>
+        <item quantity="other">%d lessons</item>
+    </plurals>
+
+    <!-- Not translated: shown in their own language -->
+    <string name="language_english" translatable="false">English</string>
+    <string name="language_bulgarian" translatable="false">Български</string>
+    <string name="text_size_preview" translatable="false">Здравей! Hello!</string>
+</resources>

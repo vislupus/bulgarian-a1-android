@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Backup decision (Android 12+): nothing is uploaded to cloud backup, because lesson answers can contain
+  personal details (exercises ask for name, address, phone). A user-started device-to-device transfer may
+  copy progress and settings to a new phone. Older Android versions: android:allowBackup="false".
+  The supported way to keep a copy is Settings > Export progress.
+-->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="root" path="." />
+        <exclude domain="file" path="." />
+        <exclude domain="database" path="." />
+        <exclude domain="sharedpref" path="." />
+        <exclude domain="external" path="." />
+    </cloud-backup>
+    <device-transfer>
+        <include domain="database" path="progress.db" />
+        <include domain="sharedpref" path="settings.xml" />
+    </device-transfer>
+</data-extraction-rules>

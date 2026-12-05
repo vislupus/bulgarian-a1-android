@@ -1,0 +1,22 @@
+# --- Private signing material: NEVER commit, upload or share ---
+/signing/*
+# Public, non-secret signing identity (kept in version control so a lost key is detected)
+!/signing/release-cert.sha256
+!/signing/signing-state.json
+
+# --- Machine-local configuration and build state ---
+/local.properties
+/.build-local/
+/.gradle/
+/.kotlin/
+/build/
+/app/build/
+/dist/
+/captures/
+.externalNativeBuild/
+.cxx/
+
+# --- IDE ---
+/.idea/
+*.iml
+.DS_Store

@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bulgarian UI texts. Keep the same names as res/values/strings.xml. -->
+<resources>
+    <string name="app_name">Български A1</string>
+
+    <string name="action_settings">Настройки</string>
+    <string name="action_back">Назад</string>
+    <string name="action_more">Още опции</string>
+    <string name="action_retry">Опитай отново</string>
+    <string name="action_cancel">Отказ</string>
+    <string name="action_clear">Изчисти</string>
+    <string name="action_delete">Изтрий</string>
+    <string name="action_import">Импортирай</string>
+    <string name="loading">Зареждане…</string>
+
+    <string name="course_error">Курсът не можа да се зареди.</string>
+    <string name="continue_start_label">Започни оттук</string>
+    <string name="continue_label">Продължи</string>
+    <string name="continue_day">Ден %1$d · %2$s</string>
+    <string name="continue_hint">Всеки ден отговаря на същата страница в печатния учебник.</string>
+    <string name="progress_days">Завършени дни: %1$d от %2$d</string>
+    <string name="week_label">Седмица %1$d</string>
+    <string name="lesson_meta">%1$s · стр. %2$d</string>
+    <string name="lesson_meta_fields">%1$s · стр. %2$d · попълнени %3$d/%4$d</string>
+    <string name="lesson_review">Преговор</string>
+    <string name="lesson_completed">Завършен</string>
+    <string name="lesson_row_description">Ден %1$d: %2$s. %3$s</string>
+
+    <string name="lesson_bar_title">Ден %1$d · %2$s</string>
+    <string name="lesson_bar_subtitle">Седмица %1$d · стр. %2$d в учебника</string>
+    <string name="lesson_previous">Предишен</string>
+    <string name="lesson_next">Следващ</string>
+    <string name="lesson_position">%1$d / %2$d</string>
+    <string name="lesson_error">Урокът не можа да се отвори.</string>
+    <string name="lesson_view_stopped">Изгледът на урока спря. Отвори го отново.</string>
+    <string name="save_failed">Отговорът не можа да бъде запазен.</string>
+    <string name="menu_text_larger">По-голям текст</string>
+    <string name="menu_text_smaller">По-малък текст</string>
+    <string name="menu_clear">Изчисти отговорите…</string>
+    <string name="text_size_now">Размер на текста: %1$d%%</string>
+    <string name="clear_title">Да се изчисти ли ден %1$d?</string>
+    <string name="clear_message">Отговорите и отметките в този урок ще бъдат изтрити. Това не може да се отмени.</string>
+    <string name="cleared">Отговорите са изчистени</string>
+    <string name="field_answer_label">Отговор %1$d</string>
+    <string name="field_tick_label">Отметка %1$d</string>
+    <!-- Answer check in lessons -->
+    <string name="check_answers">Провери отговорите</string>
+    <string name="show_answers">Покажи отговорите</string>
+    <string name="hide_answers">Скрий отговорите</string>
+    <string name="answer_solution_label">Отговор:</string>
+    <string name="answer_example_label">Пример:</string>
+    <string name="check_result_correct">%1$d от %2$d верни</string>
+    <string name="check_result_all_correct">Всичко е вярно (%1$d от %1$d). Браво!</string>
+    <string name="check_result_empty">%1$d без отговор</string>
+    <string name="check_result_free">Свободните отговори (преводи, твои изречения) не се проверяват: сравни ги с примерите в „Покажи отговорите“.</string>
+    <string name="check_latin_hint">Някои отговори са на латиница. Смени клавиатурата на български (кирилица).</string>
+    <string name="check_mark_correct">вярно</string>
+    <string name="check_mark_wrong">грешно</string>
+
+    <string name="settings_title">Настройки</string>
+    <string name="settings_appearance">Изглед</string>
+    <string name="settings_language">Език на приложението</string>
+    <string name="settings_language_hint">Уроците са едни и същи и на двата езика.</string>
+    <string name="settings_theme">Тема</string>
+    <string name="theme_system">Според системата</string>
+    <string name="theme_light">Светла</string>
+    <string name="theme_dark">Тъмна</string>
+    <string name="settings_text_size">Размер на текста в уроците</string>
+    <string name="settings_text_size_value">%1$d%%</string>
+    <string name="settings_stress">Ударения</string>
+    <string name="settings_stress_summary">Показвай знаци като вода́, които отбелязват ударената сричка.</string>
+    <string name="settings_typing">Писане на кирилица</string>
+    <string name="settings_typing_text">За да пишеш отговорите на български, добави българска клавиатура в настройките на клавиатурата на телефона (за Gboard: Настройки на Gboard › Езици › Добавяне на клавиатура › Български). Фонетичната подредба поставя буквите на клавиши със сходен звук (а на A, б на B …). Сменяй клавиатурите с клавиша с глобуса.</string>
+    <string name="settings_data">Твоят напредък</string>
+    <string name="settings_export">Експортирай напредъка</string>
+    <string name="settings_export_summary">Запази всички отговори и отметки във файл.</string>
+    <string name="settings_import">Импортирай напредъка</string>
+    <string name="settings_import_summary">Замени текущия напредък с експортиран файл.</string>
+    <string name="settings_reset_progress">Изтрий целия напредък</string>
+    <string name="settings_reset_progress_summary">Премахни всички отговори и отметки във всички уроци.</string>
+    <string name="settings_about">За приложението</string>
+    <string name="settings_version">Версия %1$s</string>
+    <string name="settings_privacy">Работи без интернет. Без профил, без реклами, без проследяване. Отговорите се пазят само на този телефон.</string>
+    <string name="settings_backup_note">Деинсталирането на приложението или изчистването на данните му изтрива отговорите. Използвай „Експортирай напредъка“, за да пазиш копие.</string>
+    <string name="settings_licenses">Икони: Lucide (лиценз ISC). Формите на буквите в ден 6: шрифт Lora (SIL Open Font License 1.1).</string>
+    <string name="settings_reset_settings">Върни настройките по подразбиране</string>
+    <string name="settings_reset_done">Настройките са върнати</string>
+
+    <string name="export_done">Напредъкът е запазен</string>
+    <string name="export_failed">Файлът не можа да бъде запазен.</string>
+    <string name="import_title">Да се замени ли напредъкът?</string>
+    <string name="import_message">Файлът съдържа %1$s в %2$s. Импортирането заменя целия текущ напредък (%3$s).</string>
+    <string name="import_done">Напредъкът е импортиран</string>
+    <string name="import_unreadable">Файлът не можа да бъде прочетен.</string>
+    <string name="import_too_large">Файлът е твърде голям за файл с напредък.</string>
+    <string name="import_not_progress">Това не е файл с напредък от това приложение.</string>
+    <string name="import_newer">Файлът е създаден от по-нова версия на приложението. Първо обнови приложението.</string>
+    <string name="import_invalid">Файлът е повреден или съдържа неочаквани данни. Нищо не е променено.</string>
+    <string name="import_failed">Импортирането не успя. Предишният напредък е непроменен.</string>
+    <string name="reset_title">Да се изтрие ли целият напредък?</string>
+    <string name="reset_message">Всички отговори и отметки във всички %1$d урока ще бъдат изтрити. Ако искаш копие, първо експортирай напредъка.</string>
+    <string name="reset_done">Целият напредък е изтрит</string>
+
+    <plurals name="answers_count">
+        <item quantity="one">%d отговор</item>
+        <item quantity="other">%d отговора</item>
+    </plurals>
+    <plurals name="lessons_count">
+        <item quantity="one">%d урок</item>
+        <item quantity="other">%d урока</item>
+    </plurals>
+</resources>

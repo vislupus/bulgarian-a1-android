@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Android 9+ (API 28): screen readers announce section headers as headings. -->
+    <style name="SectionHeader" parent="SectionHeaderBase">
+        <item name="android:accessibilityHeading">true</item>
+    </style>
+</resources>

@@ -1,0 +1,7 @@
+# 001 · Шест лесни букви — answer key
+## УПРАЖНЕНИЯ · Exercises
+2. = мама – mom · там – there · котка – cat · тема – topic · атом – atom · комета – comet · око – eye · ето – here is
+3. [case] а | е | к | м | о | т
+4. а | а | о | о | е | о
+5. = K → **к** · M → **м** · T → **т**
+6. * Mom is there. | * Here is a cat. | * Tom is there.

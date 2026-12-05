@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dark theme palette (same names as res/values/colors.xml). -->
+<resources>
+    <!-- Page and screen background -->
+    <color name="bg">#121417</color>
+    <!-- Main text -->
+    <color name="text">#E6E8EB</color>
+    <!-- Secondary text, glosses -->
+    <color name="text2">#A6ADB8</color>
+    <!-- Bold text in lessons, letters -->
+    <color name="strong">#B9D2FF</color>
+    <!-- Italic text, example words -->
+    <color name="em">#F0A57A</color>
+    <!-- Top bars and the lesson week band -->
+    <color name="band">#1F4E9C</color>
+    <!-- Text and icons on the band colour -->
+    <color name="on_band">#FFFFFF</color>
+    <!-- Lesson number box -->
+    <color name="navy">#163C78</color>
+    <!-- Clock hour hand -->
+    <color name="navy_line">#8AB4F8</color>
+    <!-- Review days, 'write on paper' tab -->
+    <color name="gold">#8A5A06</color>
+    <!-- Gold text on the page background -->
+    <color name="gold_text">#E0B45A</color>
+    <!-- Headings, accent colour, focused fields -->
+    <color name="heading">#8AB4F8</color>
+    <!-- Key box under the lesson title -->
+    <color name="yellow">#3B3619</color>
+    <!-- Text in the key box -->
+    <color name="yellow_text">#F2EBC2</color>
+    <!-- Bold text in the key box -->
+    <color name="key_strong">#FFB4C4</color>
+    <!-- Background of exercise and key-point sections -->
+    <color name="side">#182029</color>
+    <!-- Section tabs, diagram lines -->
+    <color name="tab">#2A5394</color>
+    <!-- 'And more' tab -->
+    <color name="teal">#24606C</color>
+    <!-- List bullets and exercise numbers -->
+    <color name="bullet">#3C6FC0</color>
+    <!-- Light boxes (notes, tips, cards) -->
+    <color name="sky">#1E2A38</color>
+    <!-- Diagram fills -->
+    <color name="sky_strong">#2A3D55</color>
+    <!-- Cards and tables -->
+    <color name="card">#1C2530</color>
+    <!-- Tip label -->
+    <color name="red">#F2B8B5</color>
+    <!-- Table lines, dividers -->
+    <color name="divider">#33404E</color>
+    <!-- Table header background -->
+    <color name="table_head">#223042</color>
+    <!-- Typed answers -->
+    <color name="input_text">#E6E8EB</color>
+    <!-- Answer field background -->
+    <color name="input_bg">#233040</color>
+    <!-- Answer field while typing -->
+    <color name="input_focus_bg">#2B3B50</color>
+    <!-- Answer field underline -->
+    <color name="input_line">#8AB4F8</color>
+    <!-- Highlighted diagram box -->
+    <color name="hot_bg">#4A421A</color>
+    <!-- Highlighted diagram border, clock minute hand -->
+    <color name="hot_line">#C9A23A</color>
+    <!-- Text in a highlighted diagram box -->
+    <color name="hot_text">#F7E7B0</color>
+    <!-- Correct answers, solutions -->
+    <color name="ok">#8EDB9F</color>
+    <!-- Background of a correct field and of solutions -->
+    <color name="ok_bg">#1B3A26</color>
+    <!-- Wrong answers -->
+    <color name="bad">#F2B8B5</color>
+    <!-- Background of a wrong field -->
+    <color name="bad_bg">#44201E</color>
+</resources>

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "app": {
+    "name": "Bulgarian A1",
+    "applicationId": "com.vislupus.bulgariana1",
+    "versionCode": 2,
+    "versionName": "1.1.0"
+  },
+  "android": {
+    "compileSdk": 35,
+    "targetSdk": 35,
+    "minSdk": 26,
+    "buildToolsMinimum": "34.0.0"
+  },
+  "toolchain": {
+    "gradle": "8.11.1",
+    "androidGradlePlugin": "8.7.3",
+    "kotlin": "2.1.20",
+    "jdkPreferredMajor": 21,
+    "jdkSupportedMajors": [17, 18, 19, 20, 21, 22, 23]
+  },
+  "release": {
+    "gradleTasks": [":app:lintRelease", ":app:testDebugUnitTest", ":app:assembleRelease"],
+    "apk": "app/build/outputs/apk/release/app-release.apk",
+    "dist": "dist/app-release.apk",
+    "nativeCodeExpected": false
+  },
+  "signing": {
+    "policy": "existing",
+    "keyAlias": "release",
+    "keystoreFile": "release.p12",
+    "keystoreType": "PKCS12",
+    "keySize": 3072,
+    "validityDays": 12000,
+    "certificateSubject": "CN=Bulgarian A1, O=VisLupus",
+    "trustedCertificateSha256": "6d9264c56cf8a4f0a261afabd40325222e56c1156d2d9dd32310c4d16787b4d9"
+  }
+}

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sizes of the native screens (lesson pages are styled in assets/lesson/lesson.css). Change and rebuild. -->
+<resources>
+    <dimen name="space_xs">4dp</dimen>
+    <dimen name="space_s">8dp</dimen>
+    <dimen name="space_m">12dp</dimen>
+    <dimen name="space_l">16dp</dimen>
+    <dimen name="space_xl">24dp</dimen>
+    <dimen name="top_bar_height">56dp</dimen>
+    <!-- Minimum touch target -->
+    <dimen name="touch_target">48dp</dimen>
+    <dimen name="icon_size">24dp</dimen>
+    <dimen name="corner_radius">12dp</dimen>
+    <dimen name="day_badge_size">40dp</dimen>
+    <dimen name="lesson_row_min_height">72dp</dimen>
+    <dimen name="text_top_bar">20sp</dimen>
+    <dimen name="text_top_bar_subtitle">13sp</dimen>
+    <dimen name="text_title">17sp</dimen>
+    <dimen name="text_body">16sp</dimen>
+    <dimen name="text_small">14sp</dimen>
+    <dimen name="text_caption">12sp</dimen>
+</resources>

@@ -1,0 +1,8 @@
+# 006 · Цялата азбука — answer key (format: see AnswerKeyParser)
+## УПРАЖНЕНИЯ · Exercises
+1. В | Е | И | Л | О | С | Ф | Ч | Ъ | Я
+2. [case] б | г | д | ж | й | ф | ц | щ | ю | я
+4. бира, вода, кафе, мляко, сок, чай
+5. = ма́ма · вода́ · ка́фе · ко́тка · добре́ · Бълга́рия · благодаря́ · рестора́нт
+6. Sofia | Plovdiv | Varna | Burgas | London | Chicago | New York | Washington
+7. = Man: Иван, Георги, Петър. Woman: Мария, Елена, Десислава.

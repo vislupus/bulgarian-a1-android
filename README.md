@@ -137,7 +137,9 @@ What was checked instead:
 | Android lint on the Windows runs | **FAIL**, fixed: run 1 — `NewApi` (`android:accessibilityHeading`, API 28, in a `values/` style → moved to `values-v28/`); run 2 — 2 × `ByteOrderMark` (a literal U+FEFF inside string literals in `LessonParser.kt` and `ProgressJsonCodec.kt` → written as the `\uFEFF` escape, also in a test). Kotlin code re-checked against the API 26 `android.jar` (no unguarded newer APIs) |
 | Version 1.0.0 after both fixes: lint, APK verification, publication to `dist\`, installed and used on the phone (owner's report) | **PASS** |
 | Kotlin code re-checked against the API 26 `android.jar` after the answer check was added; no invisible characters (BOM, U+2028/2029, bidi marks) in any source file | **PASS** |
-| Version 1.1.0: Gradle build, lint, APK verification, update install over 1.0.0 | **NOT RUN** (next run of `build-release.bat`) |
+| Version 1.1.0 on the owner's PC: Gradle build, lint, unit tests, APK verification, publication to `dist\` (1.0.0 moved to `dist\archive\`) | **PASS** |
+| 1.1.0 APK checked independently: versionCode 2, minSdk 26, targetSdk 35, no permissions, no native code, v2 signature by the same certificate as 1.0.0, all 184 asset files byte-identical to this repository, 391,121 bytes | **PASS** |
+| 1.1.0 installed as an update over 1.0.0 on the phone, saved answers kept | **NOT RUN** (not reported yet) |
 | `build-release.bat` on Windows: repeated run (same certificate), missing/corrupt key (must stop), moved project folder, build failure keeps previous `dist\`, paths with spaces/Cyrillic | **NOT RUN** |
 | Install and use on the Redmi Note 8 Pro: TalkBack, large text, keyboard, dark mode, export/import, update over an older version | **NOT RUN** |
 
